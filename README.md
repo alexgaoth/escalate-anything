@@ -17,6 +17,8 @@ Bill went up? Bag lost? Refund denied? Your agent knows who to contact, what to 
 [![MCP](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](docs/clients.md)
 [![license](https://img.shields.io/badge/code_MIT·data_CC_BY_4.0-f4c430?style=flat-square)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexgaoth-escalate-anything-5ac9213b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexgaoth-escalate-anything-5ac9213b)
+
 **[Website](https://escalate.alexgaoth.com/) · [Guides](https://escalate.alexgaoth.com/#/guides)**
 
 Every playbook has its own page, for example [United Airlines: delayed bag](https://escalate.alexgaoth.com/c/united-airlines/delayed-baggage/).
